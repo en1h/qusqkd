@@ -1,0 +1,6 @@
+{
+  "name": "제국 영지 시뮬레이션 설정 도감",
+  "description": "신뢰, 자원 확보, 외교, 전투를 통해 영지를 건설하고 성장시키는 중세 판타지 영지 시뮬레이션의 종합 세계관 설정집 및 인물 도감입니다.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
